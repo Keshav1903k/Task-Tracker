@@ -1,0 +1,76 @@
+[
+  {
+    "_id": "mock-task-1",
+    "title": "Design Dashboard Layout",
+    "description": "Create the responsive dashboard wireframes and establish the glassmorphism CSS styling palette.",
+    "status": "in-progress",
+    "priority": "high",
+    "category": "work",
+    "dueDate": "2026-07-02T16:56:41.443Z",
+    "subtasks": [
+      {
+        "_id": "sub-1",
+        "title": "Define HSL CSS variables",
+        "isCompleted": true
+      },
+      {
+        "_id": "sub-2",
+        "title": "Create glassmorphic grid template",
+        "isCompleted": false
+      },
+      {
+        "_id": "sub-3",
+        "title": "Test responsive drawer transition",
+        "isCompleted": false
+      }
+    ],
+    "createdAt": "2026-07-01T16:56:41.445Z",
+    "updatedAt": "2026-07-01T16:56:41.445Z"
+  },
+  {
+    "_id": "mock-task-2",
+    "title": "Integrate Express API",
+    "description": "Connect React Context with Node.js Express endpoints. Test CRUD and due date warning logic.",
+    "status": "pending",
+    "priority": "medium",
+    "category": "ideas",
+    "dueDate": "2026-07-04T16:56:41.445Z",
+    "subtasks": [
+      {
+        "_id": "sub-4",
+        "title": "Write controller endpoints",
+        "isCompleted": false
+      },
+      {
+        "_id": "sub-5",
+        "title": "Set up Axios/Fetch handlers in frontend",
+        "isCompleted": false
+      }
+    ],
+    "createdAt": "2026-07-01T16:56:41.445Z",
+    "updatedAt": "2026-07-01T16:56:41.445Z"
+  },
+  {
+    "_id": "mock-task-3",
+    "title": "Replenish Groceries",
+    "description": "Purchase organic fruits, dairy items, and check for coffee beans.",
+    "status": "completed",
+    "priority": "low",
+    "category": "shopping",
+    "dueDate": "2026-06-30T16:56:41.445Z",
+    "subtasks": [
+      {
+        "_id": "sub-6",
+        "title": "Almond milk & eggs",
+        "isCompleted": true
+      },
+      {
+        "_id": "sub-7",
+        "title": "Dark roast coffee beans",
+        "isCompleted": true
+      }
+    ],
+    "createdAt": "2026-06-29T16:56:41.445Z",
+    "updatedAt": "2026-06-30T16:56:41.445Z"
+  }
+]
